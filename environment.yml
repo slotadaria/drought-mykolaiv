@@ -1,0 +1,19 @@
+name: drought
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - xarray
+  - netcdf4
+  - h5netcdf
+  - geopandas
+  - rioxarray
+  - regionmask
+  - xclim
+  - scipy
+  - cdsapi
+  - matplotlib
+  - cartopy
+  - plotly
+  - requests
+  - jupyterlab

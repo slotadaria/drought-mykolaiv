@@ -1,0 +1,5 @@
+data/*.nc
+data/era5_parts/
+data/ukr_ADM*.geojson
+.ipynb_checkpoints/
+.DS_Store
